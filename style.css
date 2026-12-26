@@ -34,11 +34,15 @@ h3{font-size:1.4rem;line-height:1.4}
 
 .how,.places,.faq{max-width:1080px;margin:auto;padding:64px 20px}
 .how ol{list-style:none;counter-reset:s;margin-top:28px;display:grid;gap:26px}
-.how li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;column-gap:16px}
-.how li::before{content:counter(s);grid-row:1/3;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:700 1.5rem/1 var(--round);background:var(--cold)}
-.how li:nth-child(2)::before{background:#E6D8D8}
-.how li:nth-child(3)::before{background:var(--warm)}
+.how ol li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;column-gap:16px}
+.how ol li::before{content:counter(s);grid-row:1/3;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:700 1.5rem/1 var(--round);background:var(--cold)}
+.how ol li:nth-child(2)::before{background:#E6D8D8}
+.how ol li:nth-child(3)::before{background:var(--warm)}
 .how p,.sub,details p{color:var(--soft);max-width:36em}
+
+.temps{margin-top:48px}
+.temps ul{list-style:none;margin:16px 0 14px;padding:0;display:grid;grid-template-columns:repeat(6,1fr);border-radius:99px;overflow:hidden;background:linear-gradient(to right,var(--cold),#EBD9DA 35%,var(--warm) 65%,#FF9F85)}
+.temps li{padding:16px 0;text-align:center;font:700 1.3rem/1.2 var(--round)}
 
 .play img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:60% 50%}
 .play div{background:var(--warm);padding:30px 20px 38px}
@@ -90,8 +94,8 @@ details p{padding-bottom:18px}
  .buy{align-self:start;padding:26px 0 40px}
  .buy .btn{width:auto;display:inline-block;min-width:260px}
  .how ol{grid-template-columns:repeat(3,1fr);gap:36px}
- .how li{display:block}
- .how li::before{margin-bottom:14px}
+ .how ol li{display:block}
+ .how ol li::before{margin-bottom:14px}
  .play{display:grid;grid-template-columns:1.5fr 1fr}
  .play img{height:100%}
  .play div{display:flex;flex-direction:column;justify-content:center;padding:40px 48px}
